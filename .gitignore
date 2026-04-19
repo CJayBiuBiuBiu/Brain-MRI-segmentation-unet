@@ -1,0 +1,31 @@
+data/
+src/__pycache__/
+.vscode/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+.env
+output/
+
+# Ignore log and check files
+*.txt
+!requirements.txt
+*.pdf
+notebooks/
+gpu_check*.txt
+gpu_out.txt
+tf_out.txt
+
+# Ignore models except architecture files
+models/*.h5
+models/*.json
+models/charts/
+models/real_ablation_results.json
+models/ablation_real_results.json
+models/mixed_training_results.json
+models/robustness_results.json
+models/top_5_architectures.json
